@@ -1,9 +1,9 @@
-Welcome to the QuizzTeam wiki!
+# Welcome to the QuizzTeam wiki!
 
 Data:
 Classe Quizz:
 
-User[] Users
+User[] Users \n
 Question[] Questions
 RightAnswer[] RightAnswers
 Data QuizzData
